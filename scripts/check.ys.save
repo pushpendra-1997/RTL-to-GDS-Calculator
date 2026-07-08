@@ -1,0 +1,7 @@
+read_verilog rtl/*.v
+
+hierarchy -check
+
+stat
+
+yosys scripts/che

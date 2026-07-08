@@ -1,0 +1,21 @@
+read_verilog rtl/*.v
+
+hierarchy -top calculator
+
+proc
+opt
+
+fsm
+opt
+
+memory
+opt
+
+techmap
+opt
+
+flatten
+
+stat
+
+write_verilog reports/calculator_netlist.v

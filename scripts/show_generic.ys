@@ -1,0 +1,6 @@
+read_verilog reports/calculator_netlist.v
+
+hierarchy -top calculator
+
+show -format dot -prefix generic
+

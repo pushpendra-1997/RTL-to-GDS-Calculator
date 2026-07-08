@@ -1,0 +1,38 @@
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Waveforms
+*.vcd
+*.wlf
+
+# Vivado
+*.jou
+*.str
+*.cache
+*.hw
+*.runs
+*.sim
+
+# OpenROAD
+build/
+*.odb
+
+# OpenSTA
+*.spef
+
+# Generated layout
+*.gds
+*.def
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+

@@ -1,0 +1,21 @@
+read_verilog rtl/*.v
+
+hierarchy -top calculator
+
+proc
+opt
+
+fsm
+opt
+
+memory
+opt
+
+flatten
+
+abc -liberty libs/NangateOpenCellLibrary_typical.lib
+
+stat
+
+write_verilog reports/calculator_45nm_netlist.v
+

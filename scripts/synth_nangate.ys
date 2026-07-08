@@ -1,0 +1,51 @@
+# Read RTL
+
+read_verilog rtl/*.v
+
+# Define top module
+
+hierarchy -top calculator
+
+# Convert always blocks
+
+proc
+
+# Optimization
+
+opt
+
+# FSM extraction
+
+fsm
+opt
+
+# Memory handling
+
+memory
+opt
+
+# Convert arithmetic structures
+
+techmap
+opt
+
+# Map flip-flops using liberty
+
+dfflibmap -liberty libs/NangateOpenCellLibrary_typical.lib
+
+# Map combinational logic
+
+abc -liberty libs/NangateOpenCellLibrary_typical.lib
+
+# Cleanup
+
+opt
+
+# Statistics
+
+stat
+
+# Write mapped netlist
+
+write_verilog reports/calculator_nangate_netlist.v
+
